@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-05 06:29:53
+Generated on: 2026-12-06 06:15:13
 
 Total papers: 50
 
