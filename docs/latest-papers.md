@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-08 10:11:45
+Generated on: 2026-12-09 10:06:42
 
 Total papers: 50
 
@@ -8,39 +8,49 @@ Total papers: 50
 
 | Paper | Date | Code |
 |-------|------|------|
-| [When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650v1)<br><small>Aniello Raffaele Patrone</small> | 2026-12-03 |  |
-| [SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs](https://arxiv.org/abs/2611.41225v1)<br><small>Farida Mohsen et al.</small> | 2026-11-30 |  |
-| [Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks](https://arxiv.org/abs/2611.41170v1)<br><small>Ziming Wang et al.</small> | 2026-11-30 |  |
-| [PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations](https://arxiv.org/abs/2610.28019v1)<br><small>Yixiang Zhu et al.</small> | 2026-10-20 |  |
-| [Policy-Aligned Predictive Verification for Adaptive VLA Action-Chunk Execution](https://arxiv.org/abs/2610.21434v1)<br><small>Minkyu Kim et al.</small> | 2026-10-15 |  |
-| [When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models](https://arxiv.org/abs/2610.05719v1)<br><small>Seonghoon Yu et al.</small> | 2026-10-05 |  |
-| [ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing](https://arxiv.org/abs/2610.01856v1)<br><small>Zhugang Liu et al.</small> | 2026-10-01 |  |
-| [SparkVLA: Stop-Aware Hierarchical VLA with Adaptive Action Chunking for Long-Horizon Manipulation](https://arxiv.org/abs/2608.16172v1)<br><small>Xunyao Lei et al.</small> | 2026-08-17 |  |
+| [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645v1)<br><small>Sweta Jena et al.</small> | 2026-12-08 |  |
+| [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613v1)<br><small>Chen Wu et al.</small> | 2026-12-08 |  |
+| [Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training](https://arxiv.org/abs/2612.13296v1)<br><small>Sibo Tian et al.</small> | 2026-12-08 |  |
+| [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120v1)<br><small>Alex He et al.</small> | 2026-12-08 |  |
+| [Structured Experience Distillation for VLA Self-Improvement](https://arxiv.org/abs/2612.12927v1)<br><small>Yuchen Yang et al.</small> | 2026-12-08 |  |
+| [PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](https://arxiv.org/abs/2612.12919v1)<br><small>Dongting Li et al.</small> | 2026-12-08 |  |
+| [Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews](https://arxiv.org/abs/2612.12911v1)<br><small>Junn Jeh Tee et al.</small> | 2026-12-08 |  |
+| [PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models](https://arxiv.org/abs/2612.12638v1)<br><small>Haichao Wang et al.</small> | 2026-12-08 |  |
+| [Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation](https://arxiv.org/abs/2612.12633v1)<br><small>Huacong Xu et al.</small> | 2026-12-08 |  |
+| [Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs](https://arxiv.org/abs/2612.12606v1)<br><small>Bihui Yin et al.</small> | 2026-12-08 |  |
+| [Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study](https://arxiv.org/abs/2612.12567v1)<br><small>Ruiyang Zhang et al.</small> | 2026-12-08 |  |
+| [Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.12304v1)<br><small>Xinying Yi et al.</small> | 2026-12-08 |  |
+| [Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066v1)<br><small>Peter Böhm et al.</small> | 2026-12-07 |  |
+| [Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.12009v1)<br><small>Arash Akbari et al.</small> | 2026-12-07 |  |
+| [PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models](https://arxiv.org/abs/2612.11964v1)<br><small>Phu Loc Nguyen et al.</small> | 2026-12-07 |  |
 
 ## World Model
 
 | Paper | Date | Code |
 |-------|------|------|
-| [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](https://arxiv.org/abs/2611.24836v1)<br><small>Akshay L Chandra et al.</small> | 2026-11-18 |  |
+| [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532v1)<br><small>Moyang Liu et al.</small> | 2026-12-08 |  |
+| [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](https://arxiv.org/abs/2612.13438v1)<br><small>Daojie Peng et al.</small> | 2026-12-08 |  |
+| [What Do Continual World Action Models Actually Forget?](https://arxiv.org/abs/2612.13298v1)<br><small>Vishal Thengane et al.</small> | 2026-12-08 |  |
+| [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981v1)<br><small>Yucong Wang et al.</small> | 2026-12-08 |  |
+| [DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling](https://arxiv.org/abs/2612.12541v1)<br><small>Jiaming Liu et al.</small> | 2026-12-08 |  |
+| [FGA-WAM: Flexible Grounded Acceleration Across Autoregressive and Non-Autoregressive World Action Models through Joint Video-Action Signals](https://arxiv.org/abs/2612.12151v1)<br><small>Jinhee Kim et al.</small> | 2026-12-07 |  |
+| [Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models](https://arxiv.org/abs/2612.11911v1)<br><small>Haoyu Zhao et al.</small> | 2026-12-07 |  |
+| [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559v1)<br><small>Hongyu Yan et al.</small> | 2026-12-07 |  |
+| [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://arxiv.org/abs/2612.09718v1)<br><small>Ruowen Zhao et al.</small> | 2026-12-06 |  |
+| [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](https://arxiv.org/abs/2612.09653v1)<br><small>Jianyi Zhou et al.</small> | 2026-12-06 |  |
+| [DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation](https://arxiv.org/abs/2612.09639v2)<br><small>Ke Luo et al.</small> | 2026-12-06 |  |
+| [SpikeWAM: Spike-Based World Action Model](https://arxiv.org/abs/2612.09558v1)<br><small>Xiaoli Liu et al.</small> | 2026-12-06 |  |
+| [StateWAM: Persistent World State for World Action Models](https://arxiv.org/abs/2612.11841v1)<br><small>Guiyu Zhao et al.</small> | 2026-12-06 |  |
+| [EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation](https://arxiv.org/abs/2612.08581v1)<br><small>Dake Zhong et al.</small> | 2026-12-05 |  |
+| [SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy](https://arxiv.org/abs/2612.08226v1)<br><small>Tuan-Anh Le et al.</small> | 2026-12-04 |  |
 
 ## Policy
 
 | Paper | Date | Code |
 |-------|------|------|
-| [How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance](https://arxiv.org/abs/2612.10747v1)<br><small>Takuya Hiraoka et al.</small> | 2026-12-07 |  |
-| [Vicinal Diffusion Policy: Learning Diverse Robot Trajectories with Noise-Gated Action Neighborhoods](https://arxiv.org/abs/2612.09979v1)<br><small>Sumin Shim et al.</small> | 2026-12-06 |  |
-| [AnyH: One Action-Chunking Policy for Any Execution Horizon](https://arxiv.org/abs/2612.04360v1)<br><small>Guian Fang et al.</small> | 2026-12-02 |  |
-| [Interactive Diffusion Policy: Safe Reactive Avoidance through Proximity Sensing in Human-Robot Shared Environments](https://arxiv.org/abs/2611.36128v1)<br><small>Yeong Gwang Son et al.</small> | 2026-11-26 |  |
-| [ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking](https://arxiv.org/abs/2611.34741v1)<br><small>Jasper Gerigk et al.</small> | 2026-11-25 |  |
-| [Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation](https://arxiv.org/abs/2611.25587v1)<br><small>Weile Gong et al.</small> | 2026-11-19 |  |
-| [Horizon-Coupled Obstacle Guidance for Relative-Action Diffusion Policies](https://arxiv.org/abs/2611.09340v1)<br><small>Guangyuan Wang et al.</small> | 2026-11-06 |  |
-| [Efficient Diffusion Policy Fine Tuning with Latent Noise Representation Bridging](https://arxiv.org/abs/2611.07275v1)<br><small>Yuanchu Liang et al.</small> | 2026-11-05 |  |
-| [Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation](https://arxiv.org/abs/2611.04493v1)<br><small>Can Wang et al.</small> | 2026-11-03 |  |
-| [Spectrally Routed Diffusion Policy for Multi-Task Robotic Manipulation](https://arxiv.org/abs/2611.04477v1)<br><small>Mingcong Li et al.</small> | 2026-11-03 |  |
-| [Visuo-tactile Diffusion Policy for Robotic Manipulation with Auxiliary Tactile Dynamics Prediction](https://arxiv.org/abs/2611.02677v1)<br><small>Kaihong Ouyang et al.</small> | 2026-11-02 |  |
-| [Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning](https://arxiv.org/abs/2610.39451v1)<br><small>Shota Nomura et al.</small> | 2026-10-29 |  |
-| [HA-DiPO: Diffusion Policy Optimization for Heterogeneous Cooperative Transport](https://arxiv.org/abs/2610.33584v1)<br><small>Xuebin Li et al.</small> | 2026-10-24 |  |
-| [Refine Actions If Needed: Adaptive Action Chunk Refinement for Robot Manipulation](https://arxiv.org/abs/2610.19765v1)<br><small>Hanlin Liu et al.</small> | 2026-10-14 |  |
-| [ChunkAct: Action Chunking for Agentic Robotics](https://arxiv.org/abs/2610.18874v1)<br><small>Bingxin Xu et al.</small> | 2026-10-13 |  |
+| [Exploring Visual Representations for World-Action Models](https://arxiv.org/abs/2612.12528v1)<br><small>Jiacheng Dong et al.</small> | 2026-12-08 |  |
+| [Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking](https://arxiv.org/abs/2612.11224v1)<br><small>Zile Guo et al.</small> | 2026-12-07 |  |
+| [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741v1)<br><small>Liang Heng et al.</small> | 2026-12-07 |  |
+| [TeamEgoWAM: A Joint World-Action Model for Egocentric Teams](https://arxiv.org/abs/2612.08637v1)<br><small>Junjue Liao et al.</small> | 2026-12-05 |  |
 
 ---
