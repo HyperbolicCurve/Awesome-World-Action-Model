@@ -1,5 +1,56 @@
 [
   {
+    "id": "2612.16123v1",
+    "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+    "authors": [
+      "Ruoyu Wang",
+      "Mingyu Ma",
+      "Xintong Liu",
+      "Shengyao Zhou",
+      "Ying Wang",
+      "Rui Qian",
+      "Dawen Tian",
+      "Wenqi Ren"
+    ],
+    "summary": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipu",
+    "published": "2026-12-10",
+    "published_iso": "2026-12-10T04:53:33+00:00",
+    "url": "https://arxiv.org/abs/2612.16123v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.16123v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2612.10747v1",
+    "title": "How Smooth Can Real-Time Action Chunking Be? Success--Smoothness Trade-offs of Inference-Time Guidance",
+    "authors": [
+      "Takuya Hiraoka",
+      "Gang Yan",
+      "Yang Chen",
+      "Motoki Omura",
+      "Hideyuki Ichiwara",
+      "Shuhei Watanabe",
+      "Hirokazu Ishida"
+    ],
+    "summary": "Asynchronous execution of action chunks causes discontinuities at chunk boundaries, and inference-time guidance such as real-time chunking (RTC) reduces them without retraining. Guidance methods aim at both smooth motion and task success, yet they have mostly been tuned for success, and their success--smoothness trade-offs have not been compared. We tune the hyperparameters of four guidance methods for success and smoothness jointly and compare their Pareto fronts in the Kinetix simulation bench",
+    "published": "2026-12-07",
+    "published_iso": "2026-12-07T10:04:46+00:00",
+    "url": "https://arxiv.org/abs/2612.10747v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10747v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
     "id": "2612.06185v1",
     "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
     "authors": [
@@ -28,6 +79,174 @@
     "code_url": null,
     "project_url": null,
     "auto_category": "Policy"
+  },
+  {
+    "id": "2612.04360v1",
+    "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+    "authors": [
+      "Guian Fang",
+      "Hai Ci",
+      "Mike Zheng Shou"
+    ],
+    "summary": "Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-condit",
+    "published": "2026-12-02",
+    "published_iso": "2026-12-02T18:59:51+00:00",
+    "url": "https://arxiv.org/abs/2612.04360v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04360v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2611.41225v1",
+    "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
+    "authors": [
+      "Farida Mohsen",
+      "Thowayba Elkaffash",
+      "Hasan Kurban",
+      "Mohamed Mabrok",
+      "Nader Meskin",
+      "Ali Safa"
+    ],
+    "summary": "Action-chunked vision-language-action (VLA) policies amortise high inference costs by executing predicted trajectory chunks open-loop. On resource-constrained, low-cost manipulators, this open-loop execution renders the robot highly vulnerable to joint friction, tracking lag, and actuator command attenuation. We present SPINDLE (Shortfall Proprioceptive Inversion for Next-step Disturbance Local Execution), a finetuning-free execution-layer corrector for frozen VLAs. It pairs an offline-calibrate",
+    "published": "2026-11-30",
+    "published_iso": "2026-11-30T14:00:52+00:00",
+    "url": "https://arxiv.org/abs/2611.41225v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41225v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2611.41170v1",
+    "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
+    "authors": [
+      "Ziming Wang",
+      "Jingmin Zhu",
+      "Chutian Wang",
+      "Wenhao Zhang",
+      "Xiuyu Li"
+    ],
+    "summary": "Vision-language-action (VLA) policies control a robot by predicting short sequences of future actions, called action chunks. When the policy runs on a remote server, every chunk travels to the robot as a message. Existing ways to shorten this message compress the chunk so that it can be reconstructed closely, or execute fewer of its steps per call, and how much of a chunk the robot needs to complete its task has rarely been measured. We propose frequency-prefix execution (FPE), a training-free m",
+    "published": "2026-11-30",
+    "published_iso": "2026-11-30T13:33:12+00:00",
+    "url": "https://arxiv.org/abs/2611.41170v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41170v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2611.34741v1",
+    "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
+    "authors": [
+      "Jasper Gerigk",
+      "Yang Xu",
+      "Nicholas Rhinehart",
+      "Igor Gilitschenski"
+    ],
+    "summary": "Robot trajectories naturally decompose into variable-length phases with distinct semantic intents, such as reaching, grasping, and lifting. However, training policies to minimize MSE treats all actions as equal, obscuring their semantic structure. While latent action models attempt to create a structured prediction target by compressing action chunks into latent representations, existing approaches rely on two-stage training and context-blind decoders. Consequently, their representations are con",
+    "published": "2026-11-25",
+    "published_iso": "2026-11-25T17:19:06+00:00",
+    "url": "https://arxiv.org/abs/2611.34741v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.34741v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2611.25587v1",
+    "title": "Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation",
+    "authors": [
+      "Weile Gong",
+      "Zijian Lu",
+      "Jiahao Zheng",
+      "Bo Xu",
+      "Yiping Zuo",
+      "Jiajia Guo",
+      "Xin He",
+      "Weijun Wang",
+      "Weibei Fan"
+    ],
+    "summary": "Multimodal foundation models are advancing embodied navigation, but frequent inference incurs substantial computational cost. We present Cognitive-Horizon Action Chunking (CHAC), a training-free framework for memory-guided adaptive reasoning with a frozen navigation policy. Retained visual context, completion cues, and controller feedback determine the cognitive horizon, or how many cached waypoints the robot executes before refreshing its prediction. At the policy's stop request, local visitati",
+    "published": "2026-11-19",
+    "published_iso": "2026-11-19T06:31:49+00:00",
+    "url": "https://arxiv.org/abs/2611.25587v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.25587v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2610.39451v1",
+    "title": "Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning",
+    "authors": [
+      "Shota Nomura",
+      "Takayuki Osa",
+      "Yasuhiro Kato",
+      "Kazuki Ota",
+      "Naoki Shitanda",
+      "Tatsuya Harada"
+    ],
+    "summary": "Imitation learning has become a widely adopted approach for vision-based robot policies, owing to its conceptual simplicity, scalability, and ability to leverage large-scale datasets. As these policies have grown more capable, action chunking has become their standard interface. At each decision step the policy outputs several future actions at once. Backbones from diffusion policies to large vision-language-action models all share it. Whatever backbone produces the chunk, its temporal structure",
+    "published": "2026-10-29",
+    "published_iso": "2026-10-29T06:24:09+00:00",
+    "url": "https://arxiv.org/abs/2610.39451v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.39451v1",
+    "categories": [
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.LG",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2610.28019v1",
+    "title": "PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations",
+    "authors": [
+      "Yixiang Zhu",
+      "Ruilong Wu",
+      "Yonghao Chen",
+      "Jiaxiang Zou",
+      "Yusong Hu",
+      "Xinyu Chen"
+    ],
+    "summary": "Vision-language-action (VLA) policies are commonly deployed with asynchronous inference in real-world settings, where the next action chunk is generated while the robot is still executing the previous one. By the time the new chunk is committed, the robot and scene have changed, so the chunk is conditioned on a stale observation and task success drops sharply as this inference delay grows. Generating multiple candidate chunks could let newer observations inform the final choice, but existing mul",
+    "published": "2026-10-20",
+    "published_iso": "2026-10-20T11:08:41+00:00",
+    "url": "https://arxiv.org/abs/2610.28019v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.28019v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
   },
   {
     "id": "2610.27794v1",
@@ -75,6 +294,382 @@
     "auto_category": "VLA"
   },
   {
+    "id": "2610.21434v1",
+    "title": "Policy-Aligned Predictive Verification for Adaptive VLA Action-Chunk Execution",
+    "authors": [
+      "Minkyu Kim",
+      "Junhoo Lee",
+      "Seungyeon Kim",
+      "Suhyun Jeon",
+      "Baekseung Kim",
+      "Donghoon Han",
+      "Nojun Kwak"
+    ],
+    "summary": "Vision-language-action (VLA) policies generate action sequences that reduce repeated inference, but deciding how much of each sequence to execute is critical to task success. Existing adaptive methods make this decision using generation stability or prediction agreement, yet these signals do not establish whether executing a candidate prefix preserves the ability to complete the task. We introduce a policy-aligned predictive verifier (PAV) that anticipates the consequences of candidate action pr",
+    "published": "2026-10-15",
+    "published_iso": "2026-10-15T07:45:17+00:00",
+    "url": "https://arxiv.org/abs/2610.21434v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.21434v1",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2610.19765v1",
+    "title": "Refine Actions If Needed: Adaptive Action Chunk Refinement for Robot Manipulation",
+    "authors": [
+      "Hanlin Liu",
+      "Zichen Zhou",
+      "Jiacheng Zhang",
+      "Liuyuan Na",
+      "Jin Jin",
+      "Guangyan Chen",
+      "Yufeng Yue",
+      "Gen Li",
+      "Fangqiang Ding"
+    ],
+    "summary": "Computationally lightweight manipulation policies predict executable actions with low inference latency, but prediction errors can limit task success. Iterative generative policies can achieve higher task success rates, but repeated network evaluations increase inference latency. Refining action proposals from computationally lightweight policies can combine these strengths, but the amount of refinement needed varies across states. We introduce RAIN (Refine Actions If Needed), a framework that p",
+    "published": "2026-10-14",
+    "published_iso": "2026-10-14T08:17:57+00:00",
+    "url": "https://arxiv.org/abs/2610.19765v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.19765v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2610.18874v1",
+    "title": "ChunkAct: Action Chunking for Agentic Robotics",
+    "authors": [
+      "Bingxin Xu",
+      "Wenrui Bao",
+      "Xinxin Liu",
+      "Jiawei Zhou",
+      "Yuzhang Shang",
+      "Emilio Ferrara"
+    ],
+    "summary": "Agentic robotics places a large language model (LLM) agent in the robot control loop, where it composes perception, motion, and vision-language-action (VLA) tools under the guidance of a memory and thereby generalizes to new tasks without retraining. This generality comes at a steep price in efficiency. Every primitive requires a round of LLM reasoning over the full interaction history, so the cost of an episode grows with the number of primitives. We find this reasoning largely redundant: once ",
+    "published": "2026-10-13",
+    "published_iso": "2026-10-13T17:59:57+00:00",
+    "url": "https://arxiv.org/abs/2610.18874v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.18874v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CL",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2610.09696v2",
+    "title": "RoboPace: Contact-Aware Time-Optimal Retiming for Action-Chunk Policies",
+    "authors": [
+      "Mimo Shirasaka",
+      "Takehiko Ohkawa",
+      "Takuya Okubo",
+      "Nicola Scianca",
+      "Tatsuya Matsushima",
+      "Kei Ota"
+    ],
+    "summary": "Robot manipulation data collection has been shifting from teleoperation toward robot-free demonstrations, through interfaces such as the Universal Manipulation Interface (UMI) or directly from human hands. Vision-Language-Action (VLA) policies trained on such data inherit the demonstrator's timing. Yet human timing does not directly transfer to robots: compliant hands tolerate fast contact, whereas robots may overshoot due to actuator and tracking limitations; conversely, robots can move faster ",
+    "published": "2026-10-07",
+    "published_iso": "2026-10-07T08:55:08+00:00",
+    "url": "https://arxiv.org/abs/2610.09696v2",
+    "pdf_url": "https://arxiv.org/pdf/2610.09696v2",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2610.07949v1",
+    "title": "Commit While Futures Agree: Consequence-Aware Adaptive Action Chunking for Robot Manipulation",
+    "authors": [
+      "Yuyan Li",
+      "Yujia Wang",
+      "Yusong Huang",
+      "Junjie Yang",
+      "Yanggang Sheng",
+      "Ziyi Shi",
+      "Wenpeng Xu",
+      "Xiaoyang Zhou",
+      "Haoang Li",
+      "Hongliang Lu",
+      "Xinhu Zheng"
+    ],
+    "summary": "Action-chunking policies predict multi-step control sequences, but a fundamental question remains: how much of a predicted action chunk should be committed before replanning? Existing systems typically execute a fixed-length prefix, implicitly assuming that the same execution horizon remains trustworthy across states. Some adaptive methods estimate this horizon from the similarity or stability of predicted actions. However, different actions may lead to the same successful outcome, whereas simil",
+    "published": "2026-10-06",
+    "published_iso": "2026-10-06T08:23:04+00:00",
+    "url": "https://arxiv.org/abs/2610.07949v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.07949v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2610.05719v1",
+    "title": "When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models",
+    "authors": [
+      "Seonghoon Yu",
+      "Dongwon Kim",
+      "HyungRok Jung",
+      "Yoonjae Baek",
+      "Byung-kwan Lee",
+      "Suha Kwak",
+      "Jeany Son"
+    ],
+    "summary": "Vision-Language-Action (VLA) models serve as unified policies for robotic manipulation, yet their expensive inference forces robots to pause between policy calls, resulting in stop-and-go execution that interrupts smooth motion and prolongs task completion. Extending the action chunk reduces policy calls and hence these pauses, but predicting farther into the future makes long-chunk execution unreliable. To understand where this unreliability arises, we analyze action errors within long chunks a",
+    "published": "2026-10-05",
+    "published_iso": "2026-10-05T03:07:36+00:00",
+    "url": "https://arxiv.org/abs/2610.05719v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.05719v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2610.01856v1",
+    "title": "ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing",
+    "authors": [
+      "Zhugang Liu",
+      "Kaichuang Zhang",
+      "Jinman Zhang",
+      "Pu Sun",
+      "Martha Asare",
+      "Jose Hernandez",
+      "Maxim Ermolinsky",
+      "Efren Saenz",
+      "Qi Lu",
+      "Jinghao Yang"
+    ],
+    "summary": "Vision-language-action (VLA) models unify visual perception, language understanding, and action generation, offering new opportunities for automation in additive manufacturing (AM). However, deployment in AM remains challenging because adapting these models to unseen robot embodiments is costly, and performance can degrade under environment changes. In this work, we present a framework for deploying OpenVLA-OFT on a FAIRINO FR3 robot in a fixed AM workcell. A data pipeline converts monocular rea",
+    "published": "2026-10-01",
+    "published_iso": "2026-10-01T15:21:05+00:00",
+    "url": "https://arxiv.org/abs/2610.01856v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.01856v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2610.01258v1",
+    "title": "ColoACT: Multi-Cue Action Chunking for Smooth Autonomous Colon Navigation on a Self-Propelled Endoscopic Robot",
+    "authors": [
+      "Jian Hu",
+      "Shujing He",
+      "Leixin Chang",
+      "Zongze Li",
+      "Ding Huang",
+      "Chaoyang Shi",
+      "Chengzhi Hu"
+    ],
+    "summary": "Autonomous colonoscopic navigation can reduce operator burden and the risk of loop formation or tissue trauma, but remains challenging due to deformable anatomy, weak-texture and specular endoscopic visuals, and contact-rich viscoelastic interactions. Existing methods either rely on geometry-driven pipelines, which are efficient and interpretable yet brittle due to manually engineered features and switching logic, or adopt learning-based policies, whose inferred depth/geometry can become tempora",
+    "published": "2026-10-01",
+    "published_iso": "2026-10-01T07:51:16+00:00",
+    "url": "https://arxiv.org/abs/2610.01258v1",
+    "pdf_url": "https://arxiv.org/pdf/2610.01258v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2609.38890v1",
+    "title": "PRICE the Action Chunks: Physical Relational Credit Assignment for Embodied Reinforcement Learning",
+    "authors": [
+      "Yangang Zou",
+      "Jiajun Lu",
+      "Weitao Zhou",
+      "Haibao Yu",
+      "Bozhou Zhang",
+      "Jiawei Wang",
+      "Honglong Tian",
+      "Minglei Li",
+      "Li Zhang"
+    ],
+    "summary": "Outcome-based reinforcement learning (RL) post-trains vision--language--action policies using terminal success signals, but assigns the same trajectory-level advantage to every action chunk. A failed episode can thus penalize useful early actions as if they caused the failure. Existing approaches seek finer-grained feedback through learned evaluators, adding task-specific supervision or additional model training. We explore, for the first time to our knowledge, whether physical relations across ",
+    "published": "2026-09-30",
+    "published_iso": "2026-09-30T03:37:31+00:00",
+    "url": "https://arxiv.org/abs/2609.38890v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.38890v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2609.36471v1",
+    "title": "Staircase Policy: Streaming Inference for World-Action Models with Large Action Chunks",
+    "authors": [
+      "Guoheng Sun",
+      "Chen Chen",
+      "Jin Wang",
+      "Ang Li",
+      "Teresa Lv"
+    ],
+    "summary": "World-Action Models (WAMs) improve robotic manipulation by conditioning action generation on predicted future observations, but future prediction adds further inference overhead to already expensive iterative action generation. Action chunking can amortize this cost over multiple actions, yet performance degrades over long execution horizons because later actions remain conditioned on stale observations. We introduce STAIRCASE POLICY, a streaming inference and training framework that turns a flo",
+    "published": "2026-09-29",
+    "published_iso": "2026-09-29T01:32:04+00:00",
+    "url": "https://arxiv.org/abs/2609.36471v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.36471v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2609.36250v1",
+    "title": "Action Chunking Proximal Policy Optimization with Feedback Correction",
+    "authors": [
+      "Sanghyun Hahn",
+      "Jonghyun Choi"
+    ],
+    "summary": "Action chunking provides temporal abstraction in reinforcement learning by selecting short action sequences instead of individual actions, but many existing approaches face two limitations in high-dimensional robotic control. First, many rely on value functions over action chunks, which can be difficult to learn as action dimensionality and chunk length grow. Second, executing chunks open-loop removes within-chunk feedback, limiting reactivity in contact-rich tasks. We present Action Chunking PP",
+    "published": "2026-09-28",
+    "published_iso": "2026-09-28T20:43:07+00:00",
+    "url": "https://arxiv.org/abs/2609.36250v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.36250v1",
+    "categories": [
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.LG",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2609.31225v1",
+    "title": "Imp-ACT: Adaptive Impedance Control and Action Chunking with Transformers to Learn Contact-Rich Manipulation from Demonstrations",
+    "authors": [
+      "Luca Zanetti",
+      "Doganay Sirintuna",
+      "Idil Ozdamar",
+      "Pietro Balatti",
+      "Heng Zhang",
+      "Arash Ajoudani"
+    ],
+    "summary": "Contact-rich manipulation requires robots to balance accurate motion tracking with compliant interaction, yet most visual-action policies leave compliance fixed at the controller level. We present Imp-ACT, a methodologically grounded and practical approach to incorporating direction-dependent Cartesian stiffness modulation directly into demonstration collection, without manual stiffness selection or offline target reconstruction. During teleoperation, a self-tuning impedance controller adapts st",
+    "published": "2026-09-25",
+    "published_iso": "2026-09-25T13:04:37+00:00",
+    "url": "https://arxiv.org/abs/2609.31225v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.31225v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2609.16745v2",
+    "title": "The Latent That Never Was: A Forensic Re-run of the CVAE Ablation in Action Chunking Transformers",
+    "authors": [
+      "Bo Kang"
+    ],
+    "summary": "Action Chunking Transformers (ACT) are widely used to learn robot manipulation from demonstrations. Their conditional variational autoencoder includes an encoder meant to capture differences between demonstrations during training. The original ACT paper reported that encoder removal dropped the mean success rate from 35% to 2% on two simulated tasks with human demonstrations. We re-ran this ablation in the original code and checked whether the findings depend on the implementation or training da",
+    "published": "2026-09-15",
+    "published_iso": "2026-09-15T07:18:26+00:00",
+    "url": "https://arxiv.org/abs/2609.16745v2",
+    "pdf_url": "https://arxiv.org/pdf/2609.16745v2",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2609.15840v1",
+    "title": "Uncertainty-Guided Sparse Refinement for Action Chunking Transformer Policies",
+    "authors": [
+      "Chenyang Wang",
+      "Yuntian Wang",
+      "Xiaoxiong Yang",
+      "Dingde Jiang",
+      "Siao Liu",
+      "Yang Liu"
+    ],
+    "summary": "Learning chunk-based visuomotor policies for long-horizon robot manipulation remains challenging. Recent action-chunking methods have shown promising performance by predicting temporally extended action sequences. However, their failures are often dominated by prediction errors at a small number of critical timesteps rather than uniformly poor predictions across the entire action chunk, making uniform refinement inefficient and insufficiently targeted. To address this bottleneck, we propose Unce",
+    "published": "2026-09-14",
+    "published_iso": "2026-09-14T16:37:35+00:00",
+    "url": "https://arxiv.org/abs/2609.15840v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.15840v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2608.25284v2",
+    "title": "Generative Action-Chunk Sampling for Adaptive Stiffness Control in Physical Human-Robot Collaboration",
+    "authors": [
+      "Aoi Otake",
+      "Ferdinand Hartmann",
+      "Ko Igari",
+      "Shingo Murata"
+    ],
+    "summary": "Physical human-robot collaboration requires a robot to provide assistance when human intention is clear while remaining compliant when several future motions are plausible. We present an adaptive stiffness framework based on generative action-chunk sampling. Conditioned on an RGB image and external joint-torque estimates, the policy samples multiple latent variables from an observation-conditioned prior and decodes them into future action chunks. Variation among the sampled action chunks is used",
+    "published": "2026-08-26",
+    "published_iso": "2026-08-26T01:44:11+00:00",
+    "url": "https://arxiv.org/abs/2608.25284v2",
+    "pdf_url": "https://arxiv.org/pdf/2608.25284v2",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
     "id": "2608.18258v2",
     "title": "VERAGMIL: A Virtual Environment for Robot Learning of Contact-Rich Granular Material Manipulation",
     "authors": [
@@ -87,6 +682,147 @@
     "published_iso": "2026-08-18T19:18:38+00:00",
     "url": "https://arxiv.org/abs/2608.18258v2",
     "pdf_url": "https://arxiv.org/pdf/2608.18258v2",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2608.16172v1",
+    "title": "SparkVLA: Stop-Aware Hierarchical VLA with Adaptive Action Chunking for Long-Horizon Manipulation",
+    "authors": [
+      "Xunyao Lei",
+      "Renjun Wu",
+      "Tianlin Huo",
+      "Xuesong Li"
+    ],
+    "summary": "At every re-observation point in a hierarchical Vision-Language-Action (VLA) system, two interface decisions must be made: when to terminate the current subtask and how far to execute the proposed action chunk. These decisions are mutually dependent---the optimal stopping point depends on what the executor plans to do, while the optimal execution length depends on where the subtask boundary lies---yet existing architectures evaluate them in isolation, an asymmetry neither module can overcome alo",
+    "published": "2026-08-17",
+    "published_iso": "2026-08-17T06:43:11+00:00",
+    "url": "https://arxiv.org/abs/2608.16172v1",
+    "pdf_url": "https://arxiv.org/pdf/2608.16172v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2608.07065v1",
+    "title": "AutoIntervene: Calibrated Intervention for Action-Chunking Imitation Learning Policies",
+    "authors": [
+      "Jinhe Tang",
+      "Weiming Zhi"
+    ],
+    "summary": "Action-chunking visuomotor policies learn from demonstrations and improve temporal consistency by predicting short action sequences rather than single-step commands. Yet perception errors and execution drift can move the robot outside the demonstration distribution, while the policy continues to produce smooth action chunks that are inconsistent with the observed state. We present AutoIntervene, an online framework that selectively transfers control between an action-chunking policy and an opera",
+    "published": "2026-08-07",
+    "published_iso": "2026-08-07T10:14:29+00:00",
+    "url": "https://arxiv.org/abs/2608.07065v1",
+    "pdf_url": "https://arxiv.org/pdf/2608.07065v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2608.02547v1",
+    "title": "Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?",
+    "authors": [
+      "Filippo Lazzati",
+      "Kyle Stachowicz",
+      "William Chen",
+      "Alberto Maria Metelli",
+      "Andrew Wagenmaker",
+      "Sergey Levine"
+    ],
+    "summary": "Action chunking---predicting and executing multiple actions instead of a single action---has proven to be a critical component for learning effective robotic control policies. However, our precise understanding of why action chunking improves performance has remained limited. In this work we seek to close this gap. Through rigorous experimental evaluations in both simulated and real-world settings, we show that existing hypotheses for the success of action chunking---temporal consistency, horizo",
+    "published": "2026-08-03",
+    "published_iso": "2026-08-03T17:32:45+00:00",
+    "url": "https://arxiv.org/abs/2608.02547v1",
+    "pdf_url": "https://arxiv.org/pdf/2608.02547v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2608.00337v1",
+    "title": "Action Chunk Scheduling for Batched Robot Policy Serving",
+    "authors": [
+      "Rohan Bansal",
+      "David He",
+      "Nadun Ranawaka Arachchige",
+      "Zhenyang Chen",
+      "Soobum Kim",
+      "Kexin Rong",
+      "Danfei Xu"
+    ],
+    "summary": "Deploying robot foundation models at scale is the next step towards realizing the potential of general-purpose robots. However, Vision-Language-Action (VLA) and other foundation models are computationally demanding, and on-device compute is constrained by power and space. In this paper, we introduce the problem of serving a robot policy to multiple robots from a remote GPU and formulate it as a scheduling problem. We build Armory, a serving system validated on fleets of both simulated and real r",
+    "published": "2026-07-31",
+    "published_iso": "2026-07-31T22:58:59+00:00",
+    "url": "https://arxiv.org/abs/2608.00337v1",
+    "pdf_url": "https://arxiv.org/pdf/2608.00337v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2607.29285v3",
+    "title": "TRACT: Temporally Routed Action Chunks with Chronological Phase Authority for Contact-Rich Manipulation",
+    "authors": [
+      "Jiahao Liu",
+      "Kento Kawaharazuka",
+      "Tasuku Makabe",
+      "Kei Okada"
+    ],
+    "summary": "Action chunking shortens the effective decision horizon of robot imitation learning by predicting multiple future actions, while conventional phase conditioning describes the current control instant. When a predicted horizon crosses a procedural boundary, assigning the current phase to the entire chunk creates a structural temporal mismatch. We present TRACT, which factorizes phase-structured action chunking into an accepted current phase and a single CURRENT-to-NEXT boundary inside the future h",
+    "published": "2026-07-31",
+    "published_iso": "2026-07-31T10:59:14+00:00",
+    "url": "https://arxiv.org/abs/2607.29285v3",
+    "pdf_url": "https://arxiv.org/pdf/2607.29285v3",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2607.24008v1",
+    "title": "FutureRTC: Real-Time Robot Execution with Anticipatory-Conditioned Action Chunking",
+    "authors": [
+      "Hai Jiang",
+      "Yixian Zou",
+      "Binbin Liang",
+      "Boqian Liu",
+      "Fanman Meng",
+      "Shuaicheng Liu"
+    ],
+    "summary": "Real-time deployment of Vision-Language-Action (VLA) policies necessitates asynchronous execution, wherein subsequent action chunks are computed concurrently with the execution of the current chunk, leading to prediction-execution misalignment and manifesting as inter-chunk discontinuities. Existing methods either superficially smooth chunk boundaries, require costly policy optimization, or exclusively forward-predict proprioceptive states yet neglect critical visual observations. In this paper,",
+    "published": "2026-07-27",
+    "published_iso": "2026-07-27T05:10:16+00:00",
+    "url": "https://arxiv.org/abs/2607.24008v1",
+    "pdf_url": "https://arxiv.org/pdf/2607.24008v1",
     "categories": [
       "cs.RO"
     ],
