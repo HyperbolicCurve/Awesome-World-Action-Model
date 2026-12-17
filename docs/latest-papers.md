@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-16 11:15:42
+Generated on: 2026-12-17 04:57:14
 
 Total papers: 50
 
@@ -8,6 +8,13 @@ Total papers: 50
 
 | Paper | Date | Code |
 |-------|------|------|
+| [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](https://arxiv.org/abs/2612.26742v1)<br><small>Xingping Chen et al.</small> | 2026-12-16 |  |
+| [Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459v1)<br><small>Haoyuan Guan et al.</small> | 2026-12-16 |  |
+| [SeamPrune: One Visual-Token Pruner for Any Driving VLA](https://arxiv.org/abs/2612.25979v1)<br><small>Jiayan Deng et al.</small> | 2026-12-16 |  |
+| [Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing](https://arxiv.org/abs/2612.25949v1)<br><small>Donghyun Shin et al.</small> | 2026-12-16 |  |
+| [LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving](https://arxiv.org/abs/2612.25945v1)<br><small>Jinhyung Kim et al.</small> | 2026-12-16 |  |
+| [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825v1)<br><small>Yusei Koen et al.</small> | 2026-12-16 |  |
+| [Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745v1)<br><small>Feng Jiang et al.</small> | 2026-12-16 |  |
 | [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](https://arxiv.org/abs/2612.24864v1)<br><small>Wenrui Xie et al.</small> | 2026-12-15 |  |
 | [Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](https://arxiv.org/abs/2612.24820v1)<br><small>Guiyi Wu et al.</small> | 2026-12-15 |  |
 | [Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies](https://arxiv.org/abs/2612.24176v1)<br><small>Lei Zhao et al.</small> | 2026-12-15 |  |
@@ -16,19 +23,14 @@ Total papers: 50
 | [SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](https://arxiv.org/abs/2612.23894v1)<br><small>Woo-Jin Wang et al.</small> | 2026-12-15 |  |
 | [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524v1)<br><small>Zhengcheng Shen et al.</small> | 2026-12-15 |  |
 | [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954v1)<br><small>Wenxuan Hu et al.</small> | 2026-12-14 |  |
-| [What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models](https://arxiv.org/abs/2612.23105v1)<br><small>Shuai Liu et al.</small> | 2026-12-14 |  |
-| [CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363v1)<br><small>Lei Xiong et al.</small> | 2026-12-14 |  |
-| [Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation](https://arxiv.org/abs/2612.22290v1)<br><small>Wentao Huang et al.</small> | 2026-12-14 |  |
-| [KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer](https://arxiv.org/abs/2612.22208v1)<br><small>Bing Huang et al.</small> | 2026-12-14 |  |
-| [Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System](https://arxiv.org/abs/2612.22178v1)<br><small>Peixuan Song et al.</small> | 2026-12-14 |  |
-| [Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training](https://arxiv.org/abs/2612.22083v1)<br><small>Zirui Li et al.</small> | 2026-12-14 |  |
-| [Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier](https://arxiv.org/abs/2612.21809v1)<br><small>Shengkai Sun et al.</small> | 2026-12-14 |  |
 
 ## World Model
 
 | Paper | Date | Code |
 |-------|------|------|
-| [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998v1)<br><small>Chaojian Shi et al.</small> | 2026-12-15 |  |
+| [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488v1)<br><small>Zhinan Yu et al.</small> | 2026-12-16 |  |
+| [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425v1)<br><small>Qin Zhao et al.</small> | 2026-12-16 |  |
+| [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998v2)<br><small>Chaojian Shi et al.</small> | 2026-12-15 |  |
 | [Mind the Cache: Agentic KV Memory Control for World Action Models](https://arxiv.org/abs/2612.24836v1)<br><small>Junyan Wang et al.</small> | 2026-12-15 |  |
 | [When to Observe Again: Adaptive Execution Horizons for World Action Models](https://arxiv.org/abs/2612.24268v1)<br><small>Xinyu Shao et al.</small> | 2026-12-15 |  |
 | [DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving](https://arxiv.org/abs/2612.22613v1)<br><small>Zhenjie Yang et al.</small> | 2026-12-14 |  |
@@ -40,13 +42,12 @@ Total papers: 50
 | [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481v1)<br><small>Siyi Tang et al.</small> | 2026-12-10 |  |
 | [GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](https://arxiv.org/abs/2612.16256v1)<br><small>Zirui Li et al.</small> | 2026-12-10 |  |
 | [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177v1)<br><small>Xiaoquan Sun et al.</small> | 2026-12-09 |  |
-| [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](https://arxiv.org/abs/2612.15069v2)<br><small>Kaiwen Song et al.</small> | 2026-12-09 |  |
-| [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](https://arxiv.org/abs/2612.14879v1)<br><small>Enrique Sanchez et al.</small> | 2026-12-09 |  |
 
 ## Policy
 
 | Paper | Date | Code |
 |-------|------|------|
+| [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008v1)<br><small>Zonghui Hua et al.</small> | 2026-12-16 |  |
 | [Predicting Semantic Latents for Robust and Efficient World-Action Models](https://arxiv.org/abs/2612.24777v1)<br><small>Yiming Gong et al.</small> | 2026-12-15 |  |
 | [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271v1)<br><small>Zhihao Xie et al.</small> | 2026-12-15 |  |
 | [σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models](https://arxiv.org/abs/2612.18007v1)<br><small>Lin Li et al.</small> | 2026-12-11 |  |
