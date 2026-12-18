@@ -320,6 +320,7 @@ Organized by **what the model predicts and how it is built**, following the embo
 
 | Model | Title | Year | Links |
 |-------|-------|------|-------|
+| **SA-WAM** | Spatially Aware World Action Model via Geometric Latent Diffusion | 2026 | [📄](https://arxiv.org/abs/2609.02531) · [🌐](https://jlopetegui98.github.io/projects/sa_wam.html) · [💻](https://github.com/jlopetegui98/sa-wam) |
 | **DreamZero** | World Action Models are Zero-shot Policies | 2026 | [📄](https://arxiv.org/abs/2602.15922) · [🌐](https://dreamzero0.github.io) |
 | **DiT4DiT** | Jointly Modeling Video Dynamics and Actions | 2026 | [📄](https://arxiv.org/abs/2603.10448) |
 | **Cosmos Policy** | Fine-Tuning Video Models for Visuomotor Control & Planning | 2026 | [📄](https://arxiv.org/abs/2601.16163) · [🌐](https://developer.nvidia.com/cosmos) |
