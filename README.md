@@ -287,6 +287,7 @@ Following the *action-tokenization* view ([Zhong et al., 2025](https://arxiv.org
 
 | Model | Title | Year | Links |
 |-------|-------|------|-------|
+| **PACE-GRPO** | Rethinking Exploration in Online RL with Diffusion-Based Robot Policies | 2026 | [📄](https://arxiv.org/abs/2612.17766) · [🌐](https://zeeshank95.github.io/pacegrpo/) · [💻](https://github.com/zeeshank95/PACE-GRPO) |
 | **π_RL** | Online RL Fine-Tuning for Flow-based VLAs | 2025 | [📄](https://arxiv.org/abs/2510.25889) |
 | **VLA-RFT** | RL Fine-Tuning with Verified Rewards in World Simulators | 2025 | [📄](https://arxiv.org/abs/2510.00406) |
 | **SimpleVLA-RL** | Scaling VLA Training via Reinforcement Learning | 2025 | [📄](https://arxiv.org/abs/2509.09674) |
