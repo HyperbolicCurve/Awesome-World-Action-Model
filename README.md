@@ -122,6 +122,7 @@ flowchart TD
 
 | Paper | Date | Code |
 |-------|------|------|
+| [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375v1)<br><small>Elie Aljalbout, Moritz Reuss et al.</small> | 2026-12-17 |  |
 | [GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models](https://arxiv.org/abs/2612.28387v1)<br><small>Ying Chai, Chenghong Li et al.</small> | 2026-12-17 |  |
 | [GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160v1)<br><small>Jindi Lv, Junyi Bao et al.</small> | 2026-12-17 |  |
 | [You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](https://arxiv.org/abs/2612.27170v1)<br><small>Haodong Li, Shaoteng Liu et al.</small> | 2026-12-16 |  |
@@ -131,18 +132,18 @@ flowchart TD
 | [Mind the Cache: Agentic KV Memory Control for World Action Models](https://arxiv.org/abs/2612.24836v1)<br><small>Junyan Wang, Zheyuan Liu et al.</small> | 2026-12-15 |  |
 | [When to Observe Again: Adaptive Execution Horizons for World Action Models](https://arxiv.org/abs/2612.24268v1)<br><small>Xinyu Shao, Xiu Li</small> | 2026-12-15 |  |
 | [DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving](https://arxiv.org/abs/2612.22613v1)<br><small>Zhenjie Yang, Xinqi Wang et al.</small> | 2026-12-14 |  |
-| [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](https://arxiv.org/abs/2612.21728v1)<br><small>ZhiYuan Feng, Zhenhua Liu et al.</small> | 2026-12-14 |  |
 
 ### Policy
 
 | Paper | Date | Code |
 |-------|------|------|
+| [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1)<br><small>Hao Chen, Guodong Lv et al.</small> | 2026-12-17 |  |
+| [Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141v1)<br><small>Siyuan Yang, Ping He et al.</small> | 2026-12-17 |  |
 | [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804v1)<br><small>Zinan Liu, Zhaolin Men et al.</small> | 2026-12-17 |  |
 | [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008v1)<br><small>Zonghui Hua, Hao Su et al.</small> | 2026-12-16 |  |
 | [Predicting Semantic Latents for Robust and Efficient World-Action Models](https://arxiv.org/abs/2612.24777v1)<br><small>Yiming Gong, Peter Schaldenbrand et al.</small> | 2026-12-15 |  |
 | [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271v1)<br><small>Zhihao Xie, Yuanhao Wang et al.</small> | 2026-12-15 |  |
 | [σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models](https://arxiv.org/abs/2612.18007v1)<br><small>Lin Li, Song Jin et al.</small> | 2026-12-11 |  |
-| [Diagnose Before You Distill: Few-Step World-Action Models Without Training](https://arxiv.org/abs/2612.17052v1)<br><small>Zihan Su</small> | 2026-12-10 |  |
 
 ---
 
@@ -466,7 +467,7 @@ Non-VLA policies and planners that remain standard baselines in the experimental
 <!-- EXT-PAPERS:start -->
 ## 🗂️ Extended Paper Index (Auto-Curated, Newest First)
 
-> A broader, continuously-mined index of recent arXiv work that complements the curated highlights above — **182 additional papers**, newest first. Last updated: 2026-12-16. Auto-generated from `data/*.json` by [`scripts/expand_papers.py`](scripts/expand_papers.py); papers already highlighted above are omitted here to avoid duplication.
+> A broader, continuously-mined index of recent arXiv work that complements the curated highlights above — **181 additional papers**, newest first. Last updated: 2026-12-16. Auto-generated from `data/*.json` by [`scripts/expand_papers.py`](scripts/expand_papers.py); papers already highlighted above are omitted here to avoid duplication.
 
 <details>
 <summary><b>VLA — General & Manipulation</b> · 43 papers</summary>
@@ -520,13 +521,12 @@ Non-VLA policies and planners that remain standard baselines in the experimental
 </details>
 
 <details>
-<summary><b>VLA — Reasoning, Planning & Dual-System</b> · 8 papers</summary>
+<summary><b>VLA — Reasoning, Planning & Dual-System</b> · 7 papers</summary>
 
 | Paper | Authors | Date | Links |
 |-------|---------|------|-------|
 | [Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs](https://arxiv.org/abs/2612.25825v1) | Yusei Koen, Taiki Miyanishi et al. | 2026-12-16 |  |
 | [Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954v1) | Wenxuan Hu, Zhiguo Zeng | 2026-12-14 |  |
-| [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](https://arxiv.org/abs/2612.16972v1) | Jiayi Zhou, Zuntao Liu et al. | 2026-12-10 |  |
 | [Do World Action Models Generalize Better than VLAs? A Robustness Study](http://arxiv.org/abs/2603.22078v1) | Zhanguang Zhang, Zhiyuan Li et al. | 2026-03-23 |  |
 | [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](http://arxiv.org/abs/2603.05147v1) | Riccardo Andrea Izzo, Gianluca Bardaro et al. | 2026-03-05 |  |
 | [Chain of World: World Model Thinking in Latent Motion](http://arxiv.org/abs/2603.03195v1) | Fuxiang Yang, Donglin Di et al. | 2026-03-03 |  |
@@ -661,11 +661,11 @@ Non-VLA policies and planners that remain standard baselines in the experimental
 
 | Paper | Authors | Date | Links |
 |-------|---------|------|-------|
+| [AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models](https://arxiv.org/abs/2612.21728v1) | ZhiYuan Feng, Zhenhua Liu et al. | 2026-12-14 |  |
 | [WAMU: Understanding How World Action Models Use Video Representations to Generalize](https://arxiv.org/abs/2612.21654v1) | Lishan Yang, Ruibiao Zhu et al. | 2026-12-14 |  |
 | [DuplexWAM: Memory Deserves Its Own Expert in World Action Models](https://arxiv.org/abs/2612.20826v1) | Xinyu Wang, Yuzhuo Chen et al. | 2026-12-13 |  |
 | [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](https://arxiv.org/abs/2612.18449v1) | Xiaoyang Liu, Xi Ye et al. | 2026-12-11 |  |
 | [WorldMemory: Unifying Recall and Prediction in World Action Models](https://arxiv.org/abs/2612.18403v2) | Jiahao Liu, Yupeng Zheng et al. | 2026-12-11 |  |
-| [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481v1) | Siyi Tang, Lei Zhang | 2026-12-10 |  |
 | [HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling](http://arxiv.org/abs/2603.29090v1) | Jaber Jaber, Osama Jaber | 2026-03-31 |  |
 | [Persistent Robot World Models: Stabilizing Multi-Step Rollouts via Reinforcement Learning](http://arxiv.org/abs/2603.25685v1) | Jai Bardhan, Patrik Drozdik et al. | 2026-03-26 |  |
 | [EVA: Aligning Video World Models with Executable Robot Actions via Inverse Dynamics Rewards](http://arxiv.org/abs/2603.17808v2) | Ruixiang Wang, Qingming Liu et al. | 2026-03-18 |  |

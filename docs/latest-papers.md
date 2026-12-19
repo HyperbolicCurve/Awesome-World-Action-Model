@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-18 04:19:46
+Generated on: 2026-12-19 04:14:17
 
 Total papers: 50
 
@@ -28,6 +28,7 @@ Total papers: 50
 
 | Paper | Date | Code |
 |-------|------|------|
+| [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375v1)<br><small>Elie Aljalbout et al.</small> | 2026-12-17 |  |
 | [GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models](https://arxiv.org/abs/2612.28387v1)<br><small>Ying Chai et al.</small> | 2026-12-17 |  |
 | [GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160v1)<br><small>Jindi Lv et al.</small> | 2026-12-17 |  |
 | [You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models](https://arxiv.org/abs/2612.27170v1)<br><small>Haodong Li et al.</small> | 2026-12-16 |  |
@@ -42,17 +43,17 @@ Total papers: 50
 | [DuplexWAM: Memory Deserves Its Own Expert in World Action Models](https://arxiv.org/abs/2612.20826v1)<br><small>Xinyu Wang et al.</small> | 2026-12-13 |  |
 | [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](https://arxiv.org/abs/2612.18449v1)<br><small>Xiaoyang Liu et al.</small> | 2026-12-11 |  |
 | [WorldMemory: Unifying Recall and Prediction in World Action Models](https://arxiv.org/abs/2612.18403v2)<br><small>Jiahao Liu et al.</small> | 2026-12-11 |  |
-| [ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models](https://arxiv.org/abs/2612.16481v1)<br><small>Siyi Tang et al.</small> | 2026-12-10 |  |
 
 ## Policy
 
 | Paper | Date | Code |
 |-------|------|------|
+| [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1)<br><small>Hao Chen et al.</small> | 2026-12-17 |  |
+| [Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141v1)<br><small>Siyuan Yang et al.</small> | 2026-12-17 |  |
 | [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804v1)<br><small>Zinan Liu et al.</small> | 2026-12-17 |  |
 | [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008v1)<br><small>Zonghui Hua et al.</small> | 2026-12-16 |  |
 | [Predicting Semantic Latents for Robust and Efficient World-Action Models](https://arxiv.org/abs/2612.24777v1)<br><small>Yiming Gong et al.</small> | 2026-12-15 |  |
 | [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271v1)<br><small>Zhihao Xie et al.</small> | 2026-12-15 |  |
 | [σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models](https://arxiv.org/abs/2612.18007v1)<br><small>Lin Li et al.</small> | 2026-12-11 |  |
-| [Diagnose Before You Distill: Few-Step World-Action Models Without Training](https://arxiv.org/abs/2612.17052v1)<br><small>Zihan Su</small> | 2026-12-10 |  |
 
 ---

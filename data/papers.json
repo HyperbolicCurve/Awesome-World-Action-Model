@@ -1,5 +1,79 @@
 [
   {
+    "id": "2612.29375v1",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "authors": [
+      "Elie Aljalbout",
+      "Moritz Reuss",
+      "Alperen Degirmenci",
+      "Jenai Xuning Yang",
+      "Yashraj Narang",
+      "Fabio Ramos"
+    ],
+    "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and Mol",
+    "published": "2026-12-17",
+    "published_iso": "2026-12-17T18:47:30+00:00",
+    "url": "https://arxiv.org/abs/2612.29375v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29375v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "World Model"
+  },
+  {
+    "id": "2612.29342v1",
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "authors": [
+      "Hao Chen",
+      "Guodong Lv",
+      "Kewei Zhang",
+      "Wenbo Huang",
+      "Yintianrun Zhang",
+      "Daquan Zhou"
+    ],
+    "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-ma",
+    "published": "2026-12-17",
+    "published_iso": "2026-12-17T18:34:37+00:00",
+    "url": "https://arxiv.org/abs/2612.29342v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29342v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
+    "id": "2612.29141v1",
+    "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+    "authors": [
+      "Siyuan Yang",
+      "Ping He",
+      "Soheil Kolouri",
+      "Zhengzhong Tu"
+    ],
+    "summary": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference framework in which the pretrained WAM verifies video and action states drafted before they are needed. Across control ",
+    "published": "2026-12-17",
+    "published_iso": "2026-12-17T17:01:13+00:00",
+    "url": "https://arxiv.org/abs/2612.29141v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29141v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "Policy"
+  },
+  {
     "id": "2612.28804v1",
     "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
     "authors": [
@@ -1215,69 +1289,5 @@
     "code_url": null,
     "project_url": null,
     "auto_category": "Policy"
-  },
-  {
-    "id": "2612.17052v1",
-    "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
-    "authors": [
-      "Zihan Su"
-    ],
-    "summary": "World-action models (WAMs) use iterative denoising to predict future observations and generate robot actions. Distillation accelerates inference, but how much of the performance lost under step reduction can be recovered without additional training? Across four WAMs on RoboTwin 2.0, two steps per denoiser reduce average task success by at most 2.9 percentage points. On LIBERO, even single-step configurations lose at most 1.4 points. Larger losses emerge at one step on RoboTwin. Through controlle",
-    "published": "2026-12-10",
-    "published_iso": "2026-12-10T16:32:26+00:00",
-    "url": "https://arxiv.org/abs/2612.17052v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17052v1",
-    "categories": [
-      "cs.RO",
-      "cs.LG"
-    ],
-    "primary_category": "cs.RO",
-    "code_url": null,
-    "project_url": null,
-    "auto_category": "Policy"
-  },
-  {
-    "id": "2612.16972v1",
-    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
-    "authors": [
-      "Jiayi Zhou",
-      "Zuntao Liu",
-      "Xiuying Wang",
-      "Sifeng Shang",
-      "Chenyu Lin",
-      "Kaiyang Zhou"
-    ],
-    "summary": "World-action models (WAMs), which predict futures to guide robot control, mostly rely on extensive action supervision and condition action prediction on a single sampled future that is vulnerable to errors. We introduce MIRAI, a latent WAM that marginalizes over multiple latent futures for action prediction and is pretrained in a self-supervised way on about 1,400 hours of video without using action labels. Specifically, MIRAI consists of a latent action model and a video world model, which are ",
-    "published": "2026-12-10",
-    "published_iso": "2026-12-10T15:52:16+00:00",
-    "url": "https://arxiv.org/abs/2612.16972v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.16972v1",
-    "categories": [
-      "cs.CV"
-    ],
-    "primary_category": "cs.CV",
-    "code_url": null,
-    "project_url": null,
-    "auto_category": "VLA"
-  },
-  {
-    "id": "2612.16481v1",
-    "title": "ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models",
-    "authors": [
-      "Siyi Tang",
-      "Lei Zhang"
-    ],
-    "summary": "Efficient World Action Models (WAMs) generate robot actions from predictive representations without explicitly generating future video during inference, yet remain vulnerable to human imperceptible visual perturbations. Prior work reveals such vulnerability, but it remains unclear how attack-induced internal changes lead to action prediction errors. To bridge this gap, we propose ResWAM, a causal tracing method that tends to unveil the internal changes in efficient WAMs caused by adversarial att",
-    "published": "2026-12-10",
-    "published_iso": "2026-12-10T10:10:22+00:00",
-    "url": "https://arxiv.org/abs/2612.16481v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.16481v1",
-    "categories": [
-      "cs.CV"
-    ],
-    "primary_category": "cs.CV",
-    "code_url": null,
-    "project_url": null,
-    "auto_category": "World Model"
   }
 ]
