@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-24 05:12:54
+Generated on: 2026-12-25 04:57:12
 
 Total papers: 50
 
@@ -8,6 +8,13 @@ Total papers: 50
 
 | Paper | Date | Code |
 |-------|------|------|
+| [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273v1)<br><small>Jiho Choi et al.</small> | 2026-12-24 |  |
+| [MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128v1)<br><small>Yifan Chang et al.</small> | 2026-12-24 |  |
+| [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035v1)<br><small>Hankyeol Kim et al.</small> | 2026-12-24 |  |
+| [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587v1)<br><small>Zhian Su et al.</small> | 2026-12-24 |  |
+| [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558v1)<br><small>Bo Yin et al.</small> | 2026-12-24 |  |
+| [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282v1)<br><small>Xin Li et al.</small> | 2026-12-24 |  |
+| [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](https://arxiv.org/abs/2612.40013v1)<br><small>Kai Pei et al.</small> | 2026-12-23 |  |
 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048v1)<br><small>Qiulin Ding et al.</small> | 2026-12-23 |  |
 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559v1)<br><small>Rongjing Wang et al.</small> | 2026-12-23 |  |
 | [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437v1)<br><small>Youngjin Hong et al.</small> | 2026-12-23 |  |
@@ -16,18 +23,12 @@ Total papers: 50
 | [Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation](https://arxiv.org/abs/2612.36909v1)<br><small>Shamoun Gergi et al.</small> | 2026-12-22 |  |
 | [Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models](https://arxiv.org/abs/2612.36454v1)<br><small>Mateo Andrés Valcárcel Ríos et al.</small> | 2026-12-22 |  |
 | [PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations](https://arxiv.org/abs/2612.36440v1)<br><small>Anda He et al.</small> | 2026-12-22 |  |
-| [PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models](https://arxiv.org/abs/2612.36206v1)<br><small>Aleksandar Krnjaic et al.</small> | 2026-12-22 |  |
-| [MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs](https://arxiv.org/abs/2612.36166v1)<br><small>Daesol Cho et al.</small> | 2026-12-22 |  |
-| [Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting](https://arxiv.org/abs/2612.36153v1)<br><small>Donghwan Kim et al.</small> | 2026-12-22 |  |
-| [Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial](https://arxiv.org/abs/2612.35884v1)<br><small>Khagendra Khatri et al.</small> | 2026-12-21 |  |
-| [RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs](https://arxiv.org/abs/2612.35707v1)<br><small>Bimal Thapa Magar et al.</small> | 2026-12-21 |  |
-| [When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models](https://arxiv.org/abs/2612.35168v1)<br><small>Xutao Wen et al.</small> | 2026-12-21 |  |
-| [DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies](https://arxiv.org/abs/2612.35065v1)<br><small>Qiyu Sun et al.</small> | 2026-12-21 |  |
 
 ## World Model
 
 | Paper | Date | Code |
 |-------|------|------|
+| [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](https://arxiv.org/abs/2612.39884v1)<br><small>Jiaming Tan et al.</small> | 2026-12-23 |  |
 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](https://arxiv.org/abs/2612.39582v1)<br><small>Haoyi Zhang</small> | 2026-12-23 |  |
 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](https://arxiv.org/abs/2612.38068v1)<br><small>Tsung-Lung Yang</small> | 2026-12-22 |  |
 | [HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models](https://arxiv.org/abs/2612.36753v1)<br><small>Xian Wu et al.</small> | 2026-12-22 |  |
@@ -53,6 +54,5 @@ Total papers: 50
 | [Can Action-Free Vision Mislead World-Action Models?](https://arxiv.org/abs/2612.30659v1)<br><small>Zihang Lyu et al.</small> | 2026-12-18 |  |
 | [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867v1)<br><small>Juil Koo et al.</small> | 2026-12-18 |  |
 | [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1)<br><small>Hao Chen et al.</small> | 2026-12-17 |  |
-| [Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141v1)<br><small>Siyuan Yang et al.</small> | 2026-12-17 |  |
 
 ---
