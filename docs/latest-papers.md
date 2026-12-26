@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-25 04:57:12
+Generated on: 2026-12-26 04:56:18
 
 Total papers: 50
 
@@ -8,6 +8,7 @@ Total papers: 50
 
 | Paper | Date | Code |
 |-------|------|------|
+| [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1)<br><small>Ying Wu et al.</small> | 2026-12-24 |  |
 | [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273v1)<br><small>Jiho Choi et al.</small> | 2026-12-24 |  |
 | [MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128v1)<br><small>Yifan Chang et al.</small> | 2026-12-24 |  |
 | [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035v1)<br><small>Hankyeol Kim et al.</small> | 2026-12-24 |  |
@@ -22,12 +23,12 @@ Total papers: 50
 | [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085v1)<br><small>Yuxuan Xiao et al.</small> | 2026-12-22 |  |
 | [Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation](https://arxiv.org/abs/2612.36909v1)<br><small>Shamoun Gergi et al.</small> | 2026-12-22 |  |
 | [Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models](https://arxiv.org/abs/2612.36454v1)<br><small>Mateo Andrés Valcárcel Ríos et al.</small> | 2026-12-22 |  |
-| [PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations](https://arxiv.org/abs/2612.36440v1)<br><small>Anda He et al.</small> | 2026-12-22 |  |
 
 ## World Model
 
 | Paper | Date | Code |
 |-------|------|------|
+| [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1)<br><small>Xiang Li et al.</small> | 2026-12-24 |  |
 | [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](https://arxiv.org/abs/2612.39884v1)<br><small>Jiaming Tan et al.</small> | 2026-12-23 |  |
 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](https://arxiv.org/abs/2612.39582v1)<br><small>Haoyi Zhang</small> | 2026-12-23 |  |
 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](https://arxiv.org/abs/2612.38068v1)<br><small>Tsung-Lung Yang</small> | 2026-12-22 |  |
@@ -53,6 +54,5 @@ Total papers: 50
 | [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](https://arxiv.org/abs/2612.30683v1)<br><small>Hua Hu et al.</small> | 2026-12-18 |  |
 | [Can Action-Free Vision Mislead World-Action Models?](https://arxiv.org/abs/2612.30659v1)<br><small>Zihang Lyu et al.</small> | 2026-12-18 |  |
 | [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867v1)<br><small>Juil Koo et al.</small> | 2026-12-18 |  |
-| [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1)<br><small>Hao Chen et al.</small> | 2026-12-17 |  |
 
 ---

@@ -107,6 +107,7 @@ flowchart TD
 
 | Paper | Date | Code |
 |-------|------|------|
+| [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1)<br><small>Ying Wu, Boxuan Dong et al.</small> | 2026-12-24 |  |
 | [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273v1)<br><small>Jiho Choi, Vijay Kumar BG et al.</small> | 2026-12-24 |  |
 | [MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128v1)<br><small>Yifan Chang, Jiangnan Shao et al.</small> | 2026-12-24 |  |
 | [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035v1)<br><small>Hankyeol Kim, Jinwoo Park et al.</small> | 2026-12-24 |  |
@@ -116,12 +117,12 @@ flowchart TD
 | [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](https://arxiv.org/abs/2612.40013v1)<br><small>Kai Pei, Jiaqi Shan et al.</small> | 2026-12-23 |  |
 | [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048v1)<br><small>Qiulin Ding, Yue Jin et al.</small> | 2026-12-23 |  |
 | [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559v1)<br><small>Rongjing Wang, Ji Song et al.</small> | 2026-12-23 |  |
-| [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437v1)<br><small>Youngjin Hong, Tian Xie et al.</small> | 2026-12-23 |  |
 
 ### World Model
 
 | Paper | Date | Code |
 |-------|------|------|
+| [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1)<br><small>Xiang Li, Yichi Zhang et al.</small> | 2026-12-24 |  |
 | [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](https://arxiv.org/abs/2612.39884v1)<br><small>Jiaming Tan, Guodong Lv et al.</small> | 2026-12-23 |  |
 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](https://arxiv.org/abs/2612.39582v1)<br><small>Haoyi Zhang</small> | 2026-12-23 |  |
 | [WAM-Guard: Three Weak Signals Make a Stronger Failure Monitor for World Action Models](https://arxiv.org/abs/2612.38068v1)<br><small>Tsung-Lung Yang</small> | 2026-12-22 |  |
@@ -131,7 +132,6 @@ flowchart TD
 | [SlotWorld: A Fast Object-Centric World Model for Robot Learning](https://arxiv.org/abs/2612.32619v1)<br><small>Liangguang Zhou, Charles Cheng Ji et al.</small> | 2026-12-19 |  |
 | [Tactile World Models for Robotic Grasping and Manipulation](https://arxiv.org/abs/2612.32297v1)<br><small>Mohsen Kaboli</small> | 2026-12-19 |  |
 | [Act by Drawing: Robot Actions as Pixels for World Action Models](https://arxiv.org/abs/2612.32223v1)<br><small>Runzhong Huang, Jiayi Su et al.</small> | 2026-12-19 |  |
-| [Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630v1)<br><small>Chenming Zhang, Wenzhao Zheng et al.</small> | 2026-12-18 |  |
 
 ### Policy
 
@@ -144,7 +144,6 @@ flowchart TD
 | [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](https://arxiv.org/abs/2612.30683v1)<br><small>Hua Hu, Zikang Zhou et al.</small> | 2026-12-18 |  |
 | [Can Action-Free Vision Mislead World-Action Models?](https://arxiv.org/abs/2612.30659v1)<br><small>Zihang Lyu, Rui Zhang et al.</small> | 2026-12-18 |  |
 | [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867v1)<br><small>Juil Koo, Jia-Wei Liu et al.</small> | 2026-12-18 |  |
-| [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1)<br><small>Hao Chen, Guodong Lv et al.</small> | 2026-12-17 |  |
 
 ---
 
@@ -468,7 +467,7 @@ Non-VLA policies and planners that remain standard baselines in the experimental
 <!-- EXT-PAPERS:start -->
 ## 🗂️ Extended Paper Index (Auto-Curated, Newest First)
 
-> A broader, continuously-mined index of recent arXiv work that complements the curated highlights above — **180 additional papers**, newest first. Last updated: 2026-12-22. Auto-generated from `data/*.json` by [`scripts/expand_papers.py`](scripts/expand_papers.py); papers already highlighted above are omitted here to avoid duplication.
+> A broader, continuously-mined index of recent arXiv work that complements the curated highlights above — **181 additional papers**, newest first. Last updated: 2026-12-23. Auto-generated from `data/*.json` by [`scripts/expand_papers.py`](scripts/expand_papers.py); papers already highlighted above are omitted here to avoid duplication.
 
 <details>
 <summary><b>VLA — General & Manipulation</b> · 46 papers</summary>
@@ -599,7 +598,7 @@ Non-VLA policies and planners that remain standard baselines in the experimental
 
 | Paper | Authors | Date | Links |
 |-------|---------|------|-------|
-| [VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference](https://arxiv.org/abs/2612.34230v1) | Xinyao Wang, Shiyu Huang et al. | 2026-12-21 |  |
+| [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437v1) | Youngjin Hong, Tian Xie et al. | 2026-12-23 |  |
 | [DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA](http://arxiv.org/abs/2603.29844v1) | Yi Chen, Yuying Ge et al. | 2026-03-31 |  |
 | [Realtime-VLA V2: Learning to Run VLAs Fast, Smooth, and Accurate](http://arxiv.org/abs/2603.26360v1) | Chen Yang, Yucheng Hu et al. | 2026-03-27 |  |
 | [DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching](http://arxiv.org/abs/2603.26320v2) | Jiayi Chen, Wenxuan Song et al. | 2026-03-27 |  |
@@ -661,10 +660,11 @@ Non-VLA policies and planners that remain standard baselines in the experimental
 </details>
 
 <details>
-<summary><b>World Models — Video Generation & WAM</b> · 7 papers</summary>
+<summary><b>World Models — Video Generation & WAM</b> · 8 papers</summary>
 
 | Paper | Authors | Date | Links |
 |-------|---------|------|-------|
+| [Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630v1) | Chenming Zhang, Wenzhao Zheng et al. | 2026-12-18 |  |
 | [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375v1) | Elie Aljalbout, Moritz Reuss et al. | 2026-12-17 |  |
 | [HCLSM: Hierarchical Causal Latent State Machines for Object-Centric World Modeling](http://arxiv.org/abs/2603.29090v1) | Jaber Jaber, Osama Jaber | 2026-03-31 |  |
 | [Persistent Robot World Models: Stabilizing Multi-Step Rollouts via Reinforcement Learning](http://arxiv.org/abs/2603.25685v1) | Jai Bardhan, Patrik Drozdik et al. | 2026-03-26 |  |

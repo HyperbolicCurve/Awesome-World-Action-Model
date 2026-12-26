@@ -1,5 +1,57 @@
 [
   {
+    "id": "2612.41454v1",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "authors": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo",
+      "Junyi Hu",
+      "Weijia Wu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA a",
+    "published": "2026-12-24",
+    "published_iso": "2026-12-24T18:59:52+00:00",
+    "url": "https://arxiv.org/abs/2612.41454v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41454v1",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "VLA"
+  },
+  {
+    "id": "2612.41448v1",
+    "title": "Motion World Models for Robot Control",
+    "authors": [
+      "Xiang Li",
+      "Yichi Zhang",
+      "Kanchana Ranasinghe",
+      "Ryan Burgert",
+      "Michael S. Ryoo"
+    ],
+    "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geome",
+    "published": "2026-12-24",
+    "published_iso": "2026-12-24T18:59:23+00:00",
+    "url": "https://arxiv.org/abs/2612.41448v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.41448v1",
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "code_url": null,
+    "project_url": null,
+    "auto_category": "World Model"
+  },
+  {
     "id": "2612.41273v1",
     "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
     "authors": [
@@ -922,32 +974,6 @@
     "auto_category": "VLA"
   },
   {
-    "id": "2612.34230v1",
-    "title": "VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference",
-    "authors": [
-      "Xinyao Wang",
-      "Shiyu Huang",
-      "Xueqi Li",
-      "Qi Liu",
-      "Shirui Zhao",
-      "Hongyi Wang",
-      "Yuan Xie"
-    ],
-    "summary": "Vision-Language-Action (VLA) models are central to embodied AI, but strict real-time inference on resource-constrained edge platforms remains challenging. A typical VLA model cascades a relatively compute-intensive Vision-Language Model (VLM) and a memory-bound Action Expert (AE). While VLM and AE support asynchronous parallelism algorithmically, running them concurrently via dual streams on a single GPU yields negligible speedup, motivating heterogeneous hardware.\n  In this work, we propose VLA",
-    "published": "2026-12-21",
-    "published_iso": "2026-12-21T07:54:08+00:00",
-    "url": "https://arxiv.org/abs/2612.34230v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.34230v1",
-    "categories": [
-      "cs.AR",
-      "cs.RO"
-    ],
-    "primary_category": "cs.AR",
-    "code_url": null,
-    "project_url": null,
-    "auto_category": "VLA"
-  },
-  {
     "id": "2612.33364v1",
     "title": "Democritus: Hierarchical Semantic Post-Training for World-Action Models",
     "authors": [
@@ -1223,30 +1249,5 @@
     "code_url": null,
     "project_url": null,
     "auto_category": "World Model"
-  },
-  {
-    "id": "2612.29342v1",
-    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-    "authors": [
-      "Hao Chen",
-      "Guodong Lv",
-      "Kewei Zhang",
-      "Wenbo Huang",
-      "Yintianrun Zhang",
-      "Daquan Zhou"
-    ],
-    "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-ma",
-    "published": "2026-12-17",
-    "published_iso": "2026-12-17T18:34:37+00:00",
-    "url": "https://arxiv.org/abs/2612.29342v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.29342v1",
-    "categories": [
-      "cs.RO",
-      "cs.AI"
-    ],
-    "primary_category": "cs.RO",
-    "code_url": null,
-    "project_url": null,
-    "auto_category": "Policy"
   }
 ]
