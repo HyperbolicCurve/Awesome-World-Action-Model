@@ -1,6 +1,6 @@
 # 📚 Latest ArXiv Papers - World Action Models
 
-Generated on: 2026-12-28 05:08:55
+Generated on: 2026-12-29 06:15:21
 
 Total papers: 50
 
@@ -8,26 +8,15 @@ Total papers: 50
 
 | Paper | Date | Code |
 |-------|------|------|
-| [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1)<br><small>Ying Wu et al.</small> | 2026-12-24 |  |
-| [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273v1)<br><small>Jiho Choi et al.</small> | 2026-12-24 |  |
-| [MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128v1)<br><small>Yifan Chang et al.</small> | 2026-12-24 |  |
-| [WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035v1)<br><small>Hankyeol Kim et al.</small> | 2026-12-24 |  |
-| [EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587v1)<br><small>Zhian Su et al.</small> | 2026-12-24 |  |
-| [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558v1)<br><small>Bo Yin et al.</small> | 2026-12-24 |  |
-| [Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving](https://arxiv.org/abs/2612.40282v1)<br><small>Xin Li et al.</small> | 2026-12-24 |  |
-| [Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion](https://arxiv.org/abs/2612.40013v1)<br><small>Kai Pei et al.</small> | 2026-12-23 |  |
-| [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048v1)<br><small>Qiulin Ding et al.</small> | 2026-12-23 |  |
-| [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559v1)<br><small>Rongjing Wang et al.</small> | 2026-12-23 |  |
-| [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437v1)<br><small>Youngjin Hong et al.</small> | 2026-12-23 |  |
-| [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227v1)<br><small>Haoyu Zhang et al.</small> | 2026-12-22 |  |
-| [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085v1)<br><small>Yuxuan Xiao et al.</small> | 2026-12-22 |  |
-| [Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation](https://arxiv.org/abs/2612.36909v1)<br><small>Shamoun Gergi et al.</small> | 2026-12-22 |  |
-| [Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models](https://arxiv.org/abs/2612.36454v1)<br><small>Mateo Andrés Valcárcel Ríos et al.</small> | 2026-12-22 |  |
+| [When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA](https://arxiv.org/abs/2612.05650v2)<br><small>Aniello Raffaele Patrone</small> | 2026-12-03 |  |
 
 ## World Model
 
 | Paper | Date | Code |
 |-------|------|------|
+| [AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search](https://arxiv.org/abs/2612.42894v1)<br><small>Tongtong Feng et al.</small> | 2026-12-26 |  |
+| [Code2World2Action: Code-Guided World Action Models](https://arxiv.org/abs/2612.42338v1)<br><small>Wenrui Bao et al.</small> | 2026-12-25 |  |
+| [Teaching World Action Models to Put the Future into Words](https://arxiv.org/abs/2612.42047v1)<br><small>Chongkei Chang et al.</small> | 2026-12-25 |  |
 | [Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448v1)<br><small>Xiang Li et al.</small> | 2026-12-24 |  |
 | [SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining](https://arxiv.org/abs/2612.39884v1)<br><small>Jiaming Tan et al.</small> | 2026-12-23 |  |
 | [Intuit-WAM: An Intuition-First World Action Model That Predicts Only What Its Memory Lacks](https://arxiv.org/abs/2612.39582v1)<br><small>Haoyi Zhang</small> | 2026-12-23 |  |
@@ -40,19 +29,25 @@ Total papers: 50
 | [Act by Drawing: Robot Actions as Pixels for World Action Models](https://arxiv.org/abs/2612.32223v1)<br><small>Runzhong Huang et al.</small> | 2026-12-19 |  |
 | [Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630v1)<br><small>Chenming Zhang et al.</small> | 2026-12-18 |  |
 | [Dexterous In-Hand Reorientation via Proprioceptive World Action Model](https://arxiv.org/abs/2612.30207v1)<br><small>Zitong Feng et al.</small> | 2026-12-18 |  |
-| [STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models](https://arxiv.org/abs/2612.29539v1)<br><small>Youssef Ghallab et al.</small> | 2026-12-17 |  |
-| [WAMology: What Matters in World Action Modeling](https://arxiv.org/abs/2612.29375v1)<br><small>Elie Aljalbout et al.</small> | 2026-12-17 |  |
 
 ## Policy
 
 | Paper | Date | Code |
 |-------|------|------|
+| [Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies](https://arxiv.org/abs/2612.42851v1)<br><small>Temitope Ibrahim Amosa et al.</small> | 2026-12-26 |  |
+| [Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution](https://arxiv.org/abs/2612.40440v1)<br><small>Malek Aburub et al.</small> | 2026-12-24 |  |
 | [CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models](https://arxiv.org/abs/2612.36925v1)<br><small>Feiyang Fu et al.</small> | 2026-12-22 |  |
 | [Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models](https://arxiv.org/abs/2612.36341v1)<br><small>Junjie Gao et al.</small> | 2026-12-22 |  |
+| [Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations](https://arxiv.org/abs/2612.36216v1)<br><small>Yuan Ding et al.</small> | 2026-12-22 |  |
+| [CausalCache: Aligning Computation with Action in Diffusion Policies](https://arxiv.org/abs/2612.36088v1)<br><small>Qiang Zhou et al.</small> | 2026-12-22 |  |
 | [REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation](https://arxiv.org/abs/2612.35153v1)<br><small>Xinyuan Lv et al.</small> | 2026-12-21 |  |
 | [Democritus: Hierarchical Semantic Post-Training for World-Action Models](https://arxiv.org/abs/2612.33364v1)<br><small>Guoze Sun et al.</small> | 2026-12-20 |  |
 | [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](https://arxiv.org/abs/2612.30683v1)<br><small>Hua Hu et al.</small> | 2026-12-18 |  |
 | [Can Action-Free Vision Mislead World-Action Models?](https://arxiv.org/abs/2612.30659v1)<br><small>Zihang Lyu et al.</small> | 2026-12-18 |  |
 | [Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models](https://arxiv.org/abs/2612.29867v1)<br><small>Juil Koo et al.</small> | 2026-12-18 |  |
+| [SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342v1)<br><small>Hao Chen et al.</small> | 2026-12-17 |  |
+| [Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141v1)<br><small>Siyuan Yang et al.</small> | 2026-12-17 |  |
+| [SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning](https://arxiv.org/abs/2612.28804v1)<br><small>Zinan Liu et al.</small> | 2026-12-17 |  |
+| [MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation](https://arxiv.org/abs/2612.20459v1)<br><small>Zhiwei Yang et al.</small> | 2026-12-13 |  |
 
 ---
